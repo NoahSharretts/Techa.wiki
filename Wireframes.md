@@ -1,12 +1,12 @@
 Techa is going to have a similar layout/functionality as instagram, but with a more techy styling to it.
 
 ## Login page
-![](https://i.imgur.com/pqqEK2F.png)
+![](https://i.imgur.com/l7TFB0r.png)
 ## Sign-up Page
-![](https://i.imgur.com/F2tIvwL.png)
+![](https://i.imgur.com/TrRMJqY.png)
 ## Feed
-![](https://i.imgur.com/AHLdXNj.png)
+![](https://i.imgur.com/qLOtGxA.png)
 ## User Page
-![](https://i.imgur.com/I2Xlwsf.png)
+![](https://i.imgur.com/waEx3da.png)
 ## Single Post
-![](https://i.imgur.com/OQ5E4yl.png)
+![](https://i.imgur.com/paw5dkn.png)
